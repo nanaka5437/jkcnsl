@@ -4,6 +4,7 @@ on:
   push:
     tags:
       - 'v*'
+  # タグを指定して手動実行すると、そのタグのリリースを作り直せる
   workflow_dispatch:
 
 permissions:
